@@ -4,8 +4,6 @@ on:
   schedule:
     # 北京时间 00:03（UTC 16:03），避开整点高负载时段
     - cron: '3 16 * * *'
-    # 临时测试：北京时间 02:05（UTC 18:05）
-    - cron: '5 18 * * *'
 permissions:
   contents: read
 jobs:

@@ -2,8 +2,8 @@ name: 签到
 on:
   workflow_dispatch:
   schedule:
-    # 北京时间 00:00（UTC 16:00）
-    - cron: '0 16 * * *'
+    # 北京时间 00:03（UTC 16:03），避开整点高负载时段
+    - cron: '3 16 * * *'
 permissions:
   contents: read
 jobs:
